@@ -2,19 +2,13 @@
 
 I’m based in Beijing and work at an AI startup.
 
-### Organizational Intelligence
+### The Abundant Intelligence Hypothesis
 
-**The Abundant Intelligence Hypothesis**
+Machine intelligence is becoming increasingly abundant. Human attention, however, remains profoundly limited.
 
-Can everyone benefit from AI without having to get better at using it?
+Even recognizing that there is a question worth asking requires human attention.
 
-**Shared Observations, Isolated Contexts**
-
-Imagine a company switches lunch vendors. Two AI assistants see the same new menu.
-
-The finance team’s assistant checks the prices and finds that lunch is still within budget. The office team’s assistant compares the menu with the dietary requests it has on file and notices there’s no dairy-free option.
-
-Nobody asked them to check. Neither needed the other team’s records. The office team can ask the vendor to add a dairy-free meal without saying who needs it or why.
+**Can everyone benefit from abundant machine intelligence without having to become a better user of it?**
 
 ### Open source
 
